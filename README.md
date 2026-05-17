@@ -1,2 +1,5 @@
-# random-fact-2026-05-17T06-22-11.319Z-21random-fact-2026-05-17T06-22-11.319Z-21
-"Daily unique fact: " + steps.code.$return_value.fact
+# Daily Random Fact
+
+Baskin Robbins plain vanilla ice cream is the number one selling flavour and accounts for a quarter of their sales
+
+*Generated on 2026-05-17T06:22:13.358Z*
